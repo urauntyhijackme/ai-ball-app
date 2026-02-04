@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Ball – Comfort Zone Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2ff;
+            text-align: center;
+            padding-top: 60px;
+        }
+
+        .ball {
+            width: 220px;
+            height: 220px;
+            background-color: #4a6cff;
+            border-radius: 50%;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+            padding: 20px;
+        }
+
+        button {
+            margin-top: 30px;
+            padding: 12px 28px;
+            font-size: 16px;
+            border: none;
+            background-color: #ff7b54;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #ff6333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🎯 AI Ball</h1>
+    <p>Pull the lever to receive a question</p>
+
+    <div class="ball" id="questionBox">
+        Ready?
+    </div>
+
+    <button onclick="generateQuestion()">Pull Lever</button>
+
+    <script>
+        const questions = [
+            "What is your favourite food?",
+            "What hobby do you enjoy?",
+            "What song do you like recently?",
+            "If you could travel anywhere, where would you go?",
+            "What helps you relax?",
+            "What movie do you recommend?",
+            "What is something new you learned?",
+            "What app do you use most?",
+            "What do you enjoy doing on weekends?",
+            "What is one small goal you have?"
+        ];
+
+        function generateQuestion() {
+            const randomIndex = Math.floor(Math.random() * questions.length);
+            document.getElementById("questionBox").innerText =
+                questions[randomIndex];
+        }
+    </script>
+
+</body>
+</html>
